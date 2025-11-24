@@ -11,7 +11,20 @@
      <link rel="stylesheet" href="./styles/styles.css">
 </head>
 <body>
-    <h1>Weather API</h1>
+    <h1>Exchange Rate API</h1>
+     <form class="mainForm d-flex justify-content-center flex-column align-items-center mt-4 mx-auto gap-3" id="mainForm">
+    <div class="mainForm__input">
+      <label for="currencySearch" class="form-label">Search Currency by 3-letter abbreviation</label>
+      <input type="text" name="currencySearch" id="currencySearchInput" class="form-control" required>
+    </div>
+
+    <button class="mainForm__submit btn btn-primary" id="formSubmit" type="submit">Search Currency</button>
+  </form>
+
+  <div id="content" class="mt-4 d-flex w-75 mx-auto align-items-center justify-content-center">
+    <p class="text-center">All available Currency Exchange Rates will display here!</p>
+  </div>
+
     <!-- Axios -->
      <script src="./node_modules/axios/dist/axios.min.js"></script>
      <!-- Loadash -->
