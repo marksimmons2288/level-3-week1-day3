@@ -27,6 +27,6 @@ mainForm.addEventListener("submit", async (e) => {
 
     const exchangeRateResponse = await getExchangeRateAPI(String(searchValue));
 
-    renderExchangeResponse(exchangeRateResponse, content);
+    renderExchangeResponse(exchangeRateResponse);
   }
 });

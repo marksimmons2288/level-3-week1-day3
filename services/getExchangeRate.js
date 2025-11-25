@@ -3,7 +3,9 @@
 
 const baseUrl = 'https://v6.exchangerate-api.com';
 
-async function makeAPIRequest(endpoint) {
+async function getExchangeRateAPI(currencyAbbrev) {
+  const endpoint = `${baseUrl}/v6/d6cd3c1ddbfa8e5873dbc932/latest/${currencyAbbrev}`;
+  
   try {
     const response = await axios.get(endpoint);
 
@@ -11,7 +13,7 @@ async function makeAPIRequest(endpoint) {
 
     return {
       success: true,
-      data: data
+      data
     };
   } catch (error) {
 
@@ -22,10 +24,6 @@ async function makeAPIRequest(endpoint) {
   }
 }
 
-// Specific functions using the base function
-async function getExchangeRateAPI(baseCurrency) {
-  const endpoint = `${baseUrl}/v6/d6cd3c1ddbfa8e5873dbc932/latest/${baseCurrency}`;
-  return makeAPIRequest(endpoint);
-}
+
 
 export { getExchangeRateAPI };
