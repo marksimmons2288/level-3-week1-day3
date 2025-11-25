@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "scripts": "etc",
-    "checkEnv": "Hello-from-npm-script",
+    "check:node": "node scripts/checkEnv.js hello-from-npm-script",
     "dev": "live-server --port=3000"
   },
   "repository": {
@@ -23,6 +23,6 @@
     "axios": "~1.13.2",
     "bootstrap": "~5.3.8",
     "live-server": "^1.2.0",
-    "loadash": "^1.0.0"
+    "lodash": "^1.0.0"
   }
 }

@@ -1,13 +1,13 @@
 // Base function for API requests
 // A UTIL function
 
-const baseUrl = 'https://v6.exchangerate-api.com/';
+const baseUrl = 'https://v6.exchangerate-api.com';
 
 async function makeAPIRequest(endpoint) {
   try {
     const response = await axios.get(endpoint);
 
-    const data = await response.data;
+    const data = response.data;
 
     return {
       success: true,
@@ -24,6 +24,8 @@ async function makeAPIRequest(endpoint) {
 
 // Specific functions using the base function
 async function getExchangeRateAPI(baseCurrency) {
-  const endpoint = `${baseUrl}/v6/latest${baseCurrency}`;
+  const endpoint = `${baseUrl}/v6/d6cd3c1ddbfa8e5873dbc932/latest/${baseCurrency}`;
   return makeAPIRequest(endpoint);
 }
+
+export { getExchangeRateAPI };

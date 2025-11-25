@@ -19,11 +19,11 @@ mainForm.addEventListener("submit", async (e) => {
 
   if(searchValue.length > 0) {
     // Make the loader before the api call, then remove the loader with teh API response
-    content.innerHTML = `
-      <div class="spinner-border" role="status">
-        <span class="visually-hidden">Loading...</span>
-      </div>
-    `;
+    // content.innerHTML = `
+    //   <div class="spinner-border" role="status">
+    //     <span class="visually-hidden">Loading...</span>
+    //   </div>
+    // `;
 
     const exchangeRateResponse = await getExchangeRateAPI(String(searchValue));
 
