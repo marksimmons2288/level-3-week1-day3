@@ -1,0 +1,28 @@
+{
+  "name": "level-3-week1-day3",
+  "version": "1.0.0",
+  "description": "Advanced JS checkpoint with modules and async rendering API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "scripts": "etc",
+    "check:node": "node scripts/checkEnv.js hello-from-npm-script",
+    "dev": "live-server --port=3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marksimmons2288/level-3-week1-day3.git"
+  },
+  "author": "mark",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/marksimmons2288/level-3-week1-day3/issues"
+  },
+  "homepage": "https://github.com/marksimmons2288/level-3-week1-day3#readme",
+  "dependencies": {
+    "axios": "~1.13.2",
+    "bootstrap": "~5.3.8",
+    "live-server": "^1.2.0",
+    "lodash": "^1.0.0"
+  }
+}

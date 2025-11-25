@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exchange Rate API</title>
+    <!-- Bootstrap -->
+     <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css"/>
+     <!-- Css Styles -->
+     <link rel="stylesheet" href="./styles/styles.css"/>
+</head>
+<body>
+    <h1>Exchange Rate API</h1>
+     <form class="mainForm d-flex justify-content-center flex-column align-items-center mt-4 mx-auto gap-3" id="mainForm">
+    <div class="mainForm__input">
+      <label for="currencySearch" class="form-label">Search Currency by 3-letter abbreviation</label>
+      <input type="text" name="currencySearch" id="currencySearchInput" class="form-control" required>
+    </div>
+
+    <button class="mainForm__submit btn btn-primary" id="formSubmit" type="submit">Search Currency</button>
+  </form>
+
+  <div id="content" class="mt-4 d-flex w-75 mx-auto align-items-center justify-content-center">
+    <p class="text-center">All available Currency Exchange Rates will display here!</p>
+  </div>
+
+    <!-- Axios -->
+     <script src="./node_modules/axios/dist/axios.min.js"></script>
+     <!-- Loadash -->
+      <script src="./node_modules/lodash/lodash/.min.js"></script>
+    <!-- Main Js -->
+     <script src="./main.js" type="module"></script>
+</body>
+</html>
